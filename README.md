@@ -1,58 +1,64 @@
-## 👋 Hi there! I'm Arthur 🙃  
+# 👋 Hello, I'm Arthur Gomes
 
-🎓 **Software Engineering student** at **Anhanguera**  
-☕ **Backend-focused developer**  
-🌱 Currently working with **Java, Spring Boot & Databases**
+### Backend Developer • Java • Spring Boot • Microservices
 
----
-
-## 🚀 Tech Stack & Skills
-
-### 💻 Languages
-<div>
-  <img width="55" src="https://user-images.githubusercontent.com/25181517/117201156-9a724800-adec-11eb-9a9d-3cd0f67da4bc.png" alt="Java" title="Java"/>
-</div>
+Building scalable applications with a focus on software architecture, clean code and maintainability.
 
 ---
 
-### 🧰 Tools
-<div>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" alt="Git" title="Git"/>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/192108374-8da61ba1-99ec-41d7-80b8-fb2f7c0a4948.png" alt="GitHub" title="GitHub"/>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/192108890-200809d1-439c-4e23-90d3-b090cf9a4eea.png" alt="IntelliJ IDEA" title="IntelliJ IDEA"/>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/192109061-e138ca71-337c-4019-8d42-4792fdaa7128.png" alt="Postman" title="Postman"/>
-</div>
+## 🚀 Technologies
 
----
+### 💻 Backend
 
-### 🧩 Frameworks & Libraries
-<div>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/117201470-f6d56780-adec-11eb-8f7c-e70e376cfd07.png" alt="Spring" title="Spring"/>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/183891303-41f257f8-6b3d-487c-aa56-c497b880d0fb.png" alt="Spring Boot" title="Spring Boot"/>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/186711335-a3729606-5a78-4496-9a36-06efcc74f800.png" alt="Swagger" title="Swagger"/>
-  <img width="70" src="https://user-images.githubusercontent.com/25181517/117207242-07d5a700-adf4-11eb-975e-be04e62b984b.png" alt="Maven" title="Maven"/>
-  <br/>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/117533873-484d4480-afef-11eb-9fad-67c8605e3592.png" alt="JUnit" title="JUnit"/>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/183892181-ad32b69e-3603-418c-b8e7-99e976c2a784.png" alt="Mockito" title="Mockito"/>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/190229463-87fa862f-ccf0-48da-8023-940d287df610.png" alt="Lombok" title="Lombok"/>
-</div>
-
----
+[![Backend](https://skillicons.dev/icons?i=java,spring,nodejs,maven\&theme=dark)](https://skillicons.dev)
 
 ### 🗄️ Databases
-<div>
-  <img width="65" src="https://user-images.githubusercontent.com/25181517/117208740-bfb78400-adf5-11eb-97bb-09072b6bedfc.png" alt="PostgreSQL" title="PostgreSQL"/>
-  <img width="60" src="https://user-images.githubusercontent.com/25181517/183896128-ec99105a-ec1a-4d85-b08b-1aa1620b2046.png" alt="MySQL" title="MySQL"/>
-</div>
+
+[![Databases](https://skillicons.dev/icons?i=mysql,postgres\&theme=dark)](https://skillicons.dev)
+
+### 📨 Messaging & Integration
+
+[![Messaging](https://skillicons.dev/icons?i=kafka\&theme=dark)](https://skillicons.dev)
+
+![Apache Camel](https://img.shields.io/badge/Apache_Camel-FF6C37?style=for-the-badge\&logo=apachecamel\&logoColor=white)
+
+### 🧪 Testing
+
+![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge\&logo=junit5\&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge\&logoColor=white)
+
+### ☁️ Cloud & DevOps
+
+[![Cloud](https://skillicons.dev/icons?i=gcp,git,github,postman\&theme=dark)](https://skillicons.dev)
+
+### 🏗️ Architecture
+
+![Microservices](https://img.shields.io/badge/Microservices-0A0A0A?style=for-the-badge)
+![Hexagonal Architecture](https://img.shields.io/badge/Hexagonal_Architecture-0A0A0A?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-0A0A0A?style=for-the-badge)
 
 ---
 
-### 🖥️ Operating Systems
-<div>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/186884150-05e9ff6d-340e-4802-9533-2c3f02363ee3.png" alt="Windows" title="Windows"/>
-  <img width="50" src="https://user-images.githubusercontent.com/25181517/186884153-99edc188-e4aa-4c84-91b0-e2df260ebc33.png" alt="Ubuntu" title="Ubuntu"/>
-</div>
+## 📚 Currently Studying
+
+* Software Architecture
+* Distributed Systems
+* Event-Driven Architecture
+* Domain-Driven Design (DDD)
+* Cloud-Native Applications
 
 ---
 
+## 📊 GitHub Stats
 
+![Arthur's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ArthurGomesp\&show_icons=true\&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurGomesp\&layout=compact\&theme=tokyonight)
+
+---
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/gomesp-arthur)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ArthurGomesp)
