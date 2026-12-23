@@ -1,64 +1,11 @@
-# 👋 Hello, I'm Arthur Gomes
 
-### Backend Developer • Java • Spring Boot • Microservices
+<h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
+<p data-importer="text" align="left">I'm Arthur Gomes Pereira, a Java backend developer based in the state of São Paulo, Brazil. As an intern at Banco BV, I build REST APIs and microservices with Spring Boot and connect banking systems using Apache Camel.</p>
+<h2 data-importer="text" align="left">About me</h2>
+<p data-importer="text" align="left"> ✨ Creating (and fixing) bugs professionally since 2024.<br> 📚 I'm learning how to design event-driven systems with Kafka and trace requests across microservices with Datadog.<br> 🎯 My goal is to become a software architect in the banking industry.<br> 🎲 I turned a mini PC into a Linux homelab where I run Jellyfin and Pi-hole with Docker Compose. </p>
+<h2 data-importer="text" align="left">I code with</h2>
+<div data-importer="techs" align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="Apache logo" /> <img width="12" alt="" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java logo" /> <img width="12" alt="" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker logo" /> <img width="12" alt="" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git logo" /> <img width="12" alt="" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux logo" /> <img width="12" alt="" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js logo" /> <img width="12" alt="" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL logo" /> <img width="12" alt="" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL logo" /> <img width="12" alt="" /> <img src="https://skillicons.dev/icons?i=md" height="40" alt="Markdown logo" /> <img width="12" alt="" /> <img src="https://skillicons.dev/icons?i=ai" height="40" alt="Adobe Illustrator logo" /> <img width="12" alt="" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5 logo" /> <img width="12" alt="" /> <img src="https://skillicons.dev/icons?i=postman" height="40" alt="Postman logo" /> <img width="12" alt="" /> <img src="https://skillicons.dev/icons?i=ocaml" height="40" alt="OCaml logo" /> <img width="12" alt="" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="Spring logo" />   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="40" alt="apachekafka logo"  /></div>
+<picture data-importer="pacman"> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurGomesp/ArthurGomesp/pacman-output/pacman-contribution-graph-dark.svg?game=pacman"> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurGomesp/ArthurGomesp/pacman-output/pacman-contribution-graph.svg?game=pacman"> <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ArthurGomesp/ArthurGomesp/pacman-output/pacman-contribution-graph.svg?game=pacman"> </picture>
 
-Building scalable applications with a focus on software architecture, clean code and maintainability.
 
----
-
-## 🚀 Technologies
-
-### 💻 Backend
-
-[![Backend](https://skillicons.dev/icons?i=java,spring,nodejs,maven\&theme=dark)](https://skillicons.dev)
-
-### 🗄️ Databases
-
-[![Databases](https://skillicons.dev/icons?i=mysql,postgres\&theme=dark)](https://skillicons.dev)
-
-### 📨 Messaging & Integration
-
-[![Messaging](https://skillicons.dev/icons?i=kafka\&theme=dark)](https://skillicons.dev)
-
-![Apache Camel](https://img.shields.io/badge/Apache_Camel-FF6C37?style=for-the-badge\&logo=apachecamel\&logoColor=white)
-
-### 🧪 Testing
-
-![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge\&logo=junit5\&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge\&logoColor=white)
-
-### ☁️ Cloud & DevOps
-
-[![Cloud](https://skillicons.dev/icons?i=gcp,git,github,postman\&theme=dark)](https://skillicons.dev)
-
-### 🏗️ Architecture
-
-![Microservices](https://img.shields.io/badge/Microservices-0A0A0A?style=for-the-badge)
-![Hexagonal Architecture](https://img.shields.io/badge/Hexagonal_Architecture-0A0A0A?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-0A0A0A?style=for-the-badge)
-
----
-
-## 📚 Currently Studying
-
-* Software Architecture
-* Distributed Systems
-* Event-Driven Architecture
-* Domain-Driven Design (DDD)
-* Cloud-Native Applications
-
----
-
-## 📊 GitHub Stats
-
-![Arthur's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ArthurGomesp\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurGomesp\&layout=compact\&theme=tokyonight)
-
----
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/gomesp-arthur)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ArthurGomesp)
